@@ -2,114 +2,6 @@
   "banks": {
     "bowditch": [
       {
-        "date": "2026-11-04",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.5,
-            "lon": -76.58333,
-            "strength": 1.1563,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.33334,
-            "lon": -77.0,
-            "strength": 5.1808,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.41667,
-            "lon": -76.83333,
-            "strength": 13.9757,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.41667,
-            "lon": -76.83333,
-            "strength": 19.555,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.41667,
-            "lon": -77.33333,
-            "strength": 0.8618,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.33334,
-            "lon": -77.08333,
-            "strength": 0.6097,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.41667,
-            "lon": -76.91666,
-            "strength": 11.9541,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.41667,
-            "lon": -76.91666,
-            "strength": 16.4642,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
         "date": "2026-11-06",
         "features": [
           {
@@ -1296,30 +1188,28 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "california": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
             "lat": 17.66667,
-            "lon": -76.41666,
-            "strength": 1.3959,
+            "lon": -77.33333,
+            "strength": 1.0061,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
           },
           {
             "kind": "convergence",
             "label": "Current convergence",
-            "lat": 17.75,
-            "lon": -76.41666,
-            "strength": 6.5526,
+            "lat": 17.25,
+            "lon": -77.25,
+            "strength": 3.7286,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -1329,51 +1219,9 @@
           {
             "kind": "shear",
             "label": "Current shear",
-            "lat": 17.41667,
-            "lon": -76.83333,
-            "strength": 13.9757,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.41667,
-            "lon": -76.83333,
-            "strength": 19.555,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.66667,
-            "lon": -77.16666,
-            "strength": 0.566,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.75,
-            "lon": -76.41666,
-            "strength": 1.4446,
+            "lat": 17.25,
+            "lon": -77.25,
+            "strength": 17.0054,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -1381,32 +1229,22 @@
             "persistence": "repeated feature"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.41667,
-            "lon": -76.91666,
-            "strength": 11.9541,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          },
-          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 17.41667,
-            "lon": -76.91666,
-            "strength": 16.4642,
+            "lat": 17.25,
+            "lon": -77.25,
+            "strength": 23.6574,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
+            "historical_matching_dates": 5,
             "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "california": [
       {
         "date": "2026-11-06",
         "features": [
@@ -2582,72 +2420,16 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "southdrop": [
-      {
-        "date": "2026-11-04",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.66667,
-            "lon": -76.41666,
-            "strength": 1.3959,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.66667,
-            "lon": -76.41666,
-            "strength": 4.8082,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.41667,
-            "lon": -76.83333,
-            "strength": 13.9757,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.41667,
-            "lon": -76.83333,
-            "strength": 19.555,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 17.08334,
-            "lon": -76.25,
-            "strength": 0.5767,
+            "lat": 17.66667,
+            "lon": -77.16666,
+            "strength": 0.3967,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -2655,11 +2437,11 @@
             "persistence": "not established"
           },
           {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.5,
-            "lon": -76.16666,
-            "strength": 1.0383,
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 17.58334,
+            "lon": -76.41666,
+            "strength": 7.3315,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -2667,23 +2449,11 @@
             "persistence": "not established"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.5,
-            "lon": -76.83333,
-            "strength": 11.5115,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          },
-          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 17.5,
-            "lon": -76.83333,
-            "strength": 15.7044,
+            "lat": 17.66667,
+            "lon": -76.91666,
+            "strength": 9.1146,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -2692,7 +2462,9 @@
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "southdrop": [
       {
         "date": "2026-11-06",
         "features": [
@@ -3868,18 +3640,16 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "portroyal": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 17.75,
-            "lon": -76.5,
-            "strength": 0.8847,
+            "lat": 17.25,
+            "lon": -76.91666,
+            "strength": 0.3225,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -3889,84 +3659,44 @@
           {
             "kind": "convergence",
             "label": "Current convergence",
-            "lat": 17.75,
-            "lon": -76.5,
-            "strength": 4.6213,
+            "lat": 17.0,
+            "lon": -76.25,
+            "strength": 1.3345,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 0,
+            "persistence": "not established"
+          },
+          {
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 17.0,
+            "lon": -76.25,
+            "strength": 7.9717,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 1,
+            "persistence": "not established"
+          },
+          {
+            "kind": "eddy_candidate",
+            "label": "Possible eddy / rotation",
+            "lat": 16.91667,
+            "lon": -76.41666,
+            "strength": 9.8663,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
             "historical_matching_dates": 3,
             "persistence": "repeated feature"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 10.0637,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 14.1184,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.66667,
-            "lon": -77.16666,
-            "strength": 0.566,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 10.3496,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 14.1836,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
+      }
+    ],
+    "portroyal": [
       {
         "date": "2026-11-06",
         "features": [
@@ -5106,30 +4836,28 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "henryholmes": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 18.41667,
-            "lon": -76.25,
-            "strength": 1.8063,
+            "lat": 17.66667,
+            "lon": -77.16666,
+            "strength": 0.3967,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
-            "persistence": "repeated feature"
+            "historical_matching_dates": 1,
+            "persistence": "not established"
           },
           {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.75,
-            "lon": -76.25,
-            "strength": 4.5649,
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 17.66667,
+            "lon": -76.91666,
+            "strength": 6.5675,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -5137,86 +4865,22 @@
             "persistence": "repeated feature"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.91667,
-            "lon": -75.75,
-            "strength": 6.3276,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          },
-          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 17.91667,
-            "lon": -75.75,
-            "strength": 8.8783,
+            "lat": 17.66667,
+            "lon": -76.91666,
+            "strength": 9.1146,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
+            "historical_matching_dates": 5,
             "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 18.41667,
-            "lon": -76.08333,
-            "strength": 1.868,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 6,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.83334,
-            "lon": -75.83333,
-            "strength": 1.6218,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.83334,
-            "lon": -76.0,
-            "strength": 8.2769,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 18.08334,
-            "lon": -76.0,
-            "strength": 7.9658,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
+      }
+    ],
+    "henryholmes": [
       {
         "date": "2026-11-06",
         "features": [
@@ -6404,96 +6068,28 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "grappler": [
-      {
-        "date": "2026-11-04",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 18.25,
-            "lon": -76.16666,
-            "strength": 1.1333,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.75,
-            "lon": -76.25,
-            "strength": 4.5649,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.91667,
-            "lon": -75.58333,
-            "strength": 10.4337,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.91667,
-            "lon": -75.58333,
-            "strength": 14.7547,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 18.33334,
+            "lat": 18.0,
             "lon": -76.08333,
-            "strength": 1.8547,
+            "strength": 1.0025,
             "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.83334,
-            "lon": -75.83333,
-            "strength": 1.6218,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
             "historical_matching_dates": 0,
             "persistence": "not established"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.83334,
-            "lon": -76.0,
-            "strength": 8.2769,
+            "kind": "convergence",
+            "label": "Current convergence",
+            "lat": 18.0,
+            "lon": -76.08333,
+            "strength": 2.8448,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -6501,11 +6097,23 @@
             "persistence": "not established"
           },
           {
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 18.08334,
+            "lon": -76.08333,
+            "strength": 16.086,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 2,
+            "persistence": "repeated feature"
+          },
+          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
             "lat": 18.08334,
-            "lon": -75.58333,
-            "strength": 9.7583,
+            "lon": -76.08333,
+            "strength": 21.3855,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -6514,7 +6122,9 @@
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "grappler": [
       {
         "date": "2026-11-06",
         "features": [
@@ -7702,42 +7312,28 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "formigas": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 18.41667,
-            "lon": -76.16666,
-            "strength": 0.9323,
+            "lat": 18.0,
+            "lon": -76.08333,
+            "strength": 1.0025,
             "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 18.58334,
-            "lon": -76.16666,
-            "strength": 1.0038,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
             "historical_matching_dates": 1,
             "persistence": "not established"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 18.58334,
-            "lon": -76.16666,
-            "strength": 6.7934,
+            "kind": "convergence",
+            "label": "Current convergence",
+            "lat": 18.0,
+            "lon": -76.08333,
+            "strength": 2.8448,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -7745,74 +7341,34 @@
             "persistence": "not established"
           },
           {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 18.58334,
-            "lon": -75.66666,
-            "strength": 9.1592,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 18.41667,
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 18.08334,
             "lon": -76.08333,
-            "strength": 1.868,
-            "unit": "\u00b0C/100 km",
+            "strength": 16.086,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
             "historical_matching_dates": 3,
             "persistence": "repeated feature"
           },
           {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 18.16667,
-            "lon": -75.58333,
-            "strength": 0.2097,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 18.25,
-            "lon": -75.41666,
-            "strength": 11.977,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          },
-          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 18.25,
-            "lon": -75.41666,
-            "strength": 16.8691,
+            "lat": 18.08334,
+            "lon": -76.08333,
+            "strength": 21.3855,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
+            "historical_matching_dates": 4,
+            "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "formigas": [
       {
         "date": "2026-11-06",
         "features": [
@@ -9000,84 +8556,40 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "mobayair": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 18.75,
-            "lon": -77.66666,
-            "strength": 0.6156,
+            "lat": 18.25,
+            "lon": -76.0,
+            "strength": 0.7257,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 6,
-            "persistence": "repeated feature"
+            "historical_matching_dates": 0,
+            "persistence": "not established"
           },
           {
             "kind": "convergence",
             "label": "Current convergence",
-            "lat": 18.91667,
-            "lon": -77.91666,
-            "strength": 0.5062,
+            "lat": 18.33334,
+            "lon": -75.75,
+            "strength": 1.7958,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
+            "historical_matching_dates": 1,
+            "persistence": "not established"
           },
           {
             "kind": "shear",
             "label": "Current shear",
-            "lat": 18.83334,
-            "lon": -77.75,
-            "strength": 5.1638,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 18.83334,
-            "lon": -77.75,
-            "strength": 6.7231,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 18.66667,
-            "lon": -77.58333,
-            "strength": 0.5649,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 18.66667,
-            "lon": -78.16666,
-            "strength": 0.259,
+            "lat": 18.25,
+            "lon": -76.0,
+            "strength": 15.7733,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -9085,32 +8597,22 @@
             "persistence": "repeated feature"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 18.75,
-            "lon": -77.66666,
-            "strength": 4.2637,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 6,
-            "persistence": "repeated feature"
-          },
-          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 18.66667,
-            "lon": -78.33333,
-            "strength": 5.6381,
+            "lat": 18.25,
+            "lon": -76.0,
+            "strength": 18.9508,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
+            "historical_matching_dates": 2,
+            "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "mobayair": [
       {
         "date": "2026-11-06",
         "features": [
@@ -10250,42 +9752,40 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "castle": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 18.41667,
-            "lon": -76.25,
-            "strength": 1.8063,
+            "lat": 18.83334,
+            "lon": -78.16666,
+            "strength": 0.9631,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
+            "historical_matching_dates": 3,
             "persistence": "repeated feature"
           },
           {
             "kind": "convergence",
             "label": "Current convergence",
-            "lat": 18.5,
-            "lon": -76.25,
-            "strength": 1.5022,
+            "lat": 18.66667,
+            "lon": -77.58333,
+            "strength": 1.8392,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
+            "historical_matching_dates": 0,
             "persistence": "not established"
           },
           {
             "kind": "shear",
             "label": "Current shear",
-            "lat": 18.5,
-            "lon": -76.16666,
-            "strength": 6.197,
+            "lat": 18.91667,
+            "lon": -78.0,
+            "strength": 19.3248,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -10295,72 +9795,20 @@
           {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 18.5,
-            "lon": -76.16666,
-            "strength": 5.8294,
+            "lat": 18.91667,
+            "lon": -78.0,
+            "strength": 25.0704,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 18.41667,
-            "lon": -76.08333,
-            "strength": 1.868,
-            "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
             "historical_matching_dates": 5,
             "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 18.5,
-            "lon": -76.58333,
-            "strength": 1.7281,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 18.16667,
-            "lon": -76.0,
-            "strength": 6.0967,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 18.16667,
-            "lon": -76.0,
-            "strength": 7.7629,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "castle": [
       {
         "date": "2026-11-06",
         "features": [
@@ -11548,30 +10996,28 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "riverm": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 18.41667,
-            "lon": -76.25,
-            "strength": 1.8063,
+            "lat": 18.0,
+            "lon": -76.08333,
+            "strength": 1.0025,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
+            "historical_matching_dates": 2,
             "persistence": "repeated feature"
           },
           {
             "kind": "convergence",
             "label": "Current convergence",
-            "lat": 18.5,
-            "lon": -76.25,
-            "strength": 1.5022,
+            "lat": 18.0,
+            "lon": -76.08333,
+            "strength": 2.8448,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -11581,51 +11027,9 @@
           {
             "kind": "shear",
             "label": "Current shear",
-            "lat": 18.41667,
-            "lon": -76.16666,
-            "strength": 5.4286,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 18.41667,
-            "lon": -76.16666,
-            "strength": 5.5165,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 18.41667,
-            "lon": -76.16666,
-            "strength": 1.1477,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 18.5,
-            "lon": -76.58333,
-            "strength": 1.7281,
+            "lat": 18.08334,
+            "lon": -76.08333,
+            "strength": 16.086,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -11633,32 +11037,22 @@
             "persistence": "not established"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 18.58334,
-            "lon": -76.66666,
-            "strength": 4.9652,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          },
-          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 18.58334,
-            "lon": -76.66666,
-            "strength": 7.0207,
+            "lat": 18.08334,
+            "lon": -76.08333,
+            "strength": 21.3855,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
+            "historical_matching_dates": 2,
+            "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "riverm": [
       {
         "date": "2026-11-06",
         "features": [
@@ -12810,30 +12204,28 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "falmouth": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 18.83334,
-            "lon": -77.5,
-            "strength": 0.7815,
+            "lat": 18.58334,
+            "lon": -76.66666,
+            "strength": 0.5069,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 6,
-            "persistence": "repeated feature"
+            "historical_matching_dates": 1,
+            "persistence": "not established"
           },
           {
             "kind": "convergence",
             "label": "Current convergence",
-            "lat": 18.66667,
-            "lon": -77.33333,
-            "strength": 0.6943,
+            "lat": 18.58334,
+            "lon": -76.66666,
+            "strength": 1.4591,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -12843,84 +12235,32 @@
           {
             "kind": "shear",
             "label": "Current shear",
-            "lat": 18.83334,
-            "lon": -77.41666,
-            "strength": 6.5641,
+            "lat": 18.25,
+            "lon": -76.16666,
+            "strength": 9.1527,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 6,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 18.83334,
-            "lon": -77.66666,
-            "strength": 6.9886,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 5,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 18.66667,
-            "lon": -77.33333,
-            "strength": 0.8642,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 18.75,
-            "lon": -77.33333,
-            "strength": 0.1768,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
+            "historical_matching_dates": 0,
             "persistence": "not established"
           },
           {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 18.75,
-            "lon": -77.41666,
-            "strength": 5.7362,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 6,
-            "persistence": "repeated feature"
-          },
-          {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 18.75,
-            "lon": -77.5,
-            "strength": 7.0993,
+            "lat": 18.41667,
+            "lon": -76.16666,
+            "strength": 11.7435,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 6,
+            "historical_matching_dates": 2,
             "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "falmouth": [
       {
         "date": "2026-11-06",
         "features": [
@@ -14096,117 +13436,63 @@
           }
         ],
         "model_version": "3.9.2"
+      },
+      {
+        "date": "2026-12-06",
+        "features": [
+          {
+            "kind": "sst_front",
+            "label": "Temperature front",
+            "lat": 18.75,
+            "lon": -78.0,
+            "strength": 0.8184,
+            "unit": "\u00b0C/100 km",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 1,
+            "persistence": "not established"
+          },
+          {
+            "kind": "convergence",
+            "label": "Current convergence",
+            "lat": 18.66667,
+            "lon": -77.58333,
+            "strength": 1.8392,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 3,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 18.91667,
+            "lon": -77.75,
+            "strength": 18.7759,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "eddy_candidate",
+            "label": "Possible eddy / rotation",
+            "lat": 18.83334,
+            "lon": -77.91666,
+            "strength": 22.1226,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 3,
+            "persistence": "repeated feature"
+          }
+        ],
+        "model_version": "3.9.2"
       }
     ],
     "morant": [
-      {
-        "date": "2026-11-04",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.25,
-            "lon": -75.66666,
-            "strength": 1.1609,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.75,
-            "lon": -76.16666,
-            "strength": 2.382,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.66667,
-            "lon": -75.66666,
-            "strength": 8.7591,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.66667,
-            "lon": -75.66666,
-            "strength": 11.698,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.75,
-            "lon": -76.16666,
-            "strength": 1.171,
-            "unit": "\u00b0C/100 km",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "convergence",
-            "label": "Current convergence",
-            "lat": 17.25,
-            "lon": -75.66666,
-            "strength": 1.6386,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 1,
-            "persistence": "not established"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
-            "lat": 17.75,
-            "lon": -76.0,
-            "strength": 8.1981,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 2,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.25,
-            "lon": -76.33333,
-            "strength": 10.8546,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 0,
-            "persistence": "not established"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
       {
         "date": "2026-11-06",
         "features": [
@@ -15394,18 +14680,16 @@
           }
         ],
         "model_version": "3.9.2"
-      }
-    ],
-    "maiden": [
+      },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-06",
         "features": [
           {
             "kind": "sst_front",
             "label": "Temperature front",
-            "lat": 17.66667,
-            "lon": -76.5,
-            "strength": 1.1755,
+            "lat": 17.75,
+            "lon": -75.75,
+            "strength": 0.4039,
             "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -15415,52 +14699,10 @@
           {
             "kind": "convergence",
             "label": "Current convergence",
-            "lat": 17.75,
-            "lon": -76.5,
-            "strength": 4.6213,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 4,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "shear",
-            "label": "Current shear",
             "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 10.0637,
+            "lon": -75.75,
+            "strength": 1.6454,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          },
-          {
-            "kind": "eddy_candidate",
-            "label": "Possible eddy / rotation",
-            "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 14.1184,
-            "unit": "10\u207b\u2076 s\u207b\u00b9",
-            "search_radius_km": 12.8,
-            "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
-          }
-        ],
-        "model_version": "3.9.2"
-      },
-      {
-        "date": "2026-11-05",
-        "features": [
-          {
-            "kind": "sst_front",
-            "label": "Temperature front",
-            "lat": 17.75,
-            "lon": -76.75,
-            "strength": 0.5051,
-            "unit": "\u00b0C/100 km",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
             "historical_matching_dates": 0,
@@ -15469,30 +14711,32 @@
           {
             "kind": "shear",
             "label": "Current shear",
-            "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 10.3496,
+            "lat": 17.5,
+            "lon": -76.0,
+            "strength": 9.0558,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
-            "persistence": "repeated feature"
+            "historical_matching_dates": 1,
+            "persistence": "not established"
           },
           {
             "kind": "eddy_candidate",
             "label": "Possible eddy / rotation",
-            "lat": 17.58334,
-            "lon": -76.75,
-            "strength": 14.1836,
+            "lat": 17.5,
+            "lon": -76.0,
+            "strength": 11.9501,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
-            "historical_matching_dates": 3,
+            "historical_matching_dates": 2,
             "persistence": "repeated feature"
           }
         ],
         "model_version": "3.9.2"
-      },
+      }
+    ],
+    "maiden": [
       {
         "date": "2026-11-06",
         "features": [
@@ -16632,6 +15876,48 @@
           }
         ],
         "model_version": "3.9.2"
+      },
+      {
+        "date": "2026-12-06",
+        "features": [
+          {
+            "kind": "sst_front",
+            "label": "Temperature front",
+            "lat": 17.75,
+            "lon": -76.75,
+            "strength": 0.2974,
+            "unit": "\u00b0C/100 km",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 17.66667,
+            "lon": -76.91666,
+            "strength": 6.5675,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "eddy_candidate",
+            "label": "Possible eddy / rotation",
+            "lat": 17.66667,
+            "lon": -76.91666,
+            "strength": 9.1146,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          }
+        ],
+        "model_version": "3.9.2"
       }
     ],
     "cowbay": [
@@ -17358,6 +16644,48 @@
             "lat": 17.66667,
             "lon": -76.91666,
             "strength": 9.8603,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          }
+        ],
+        "model_version": "3.9.2"
+      },
+      {
+        "date": "2026-12-06",
+        "features": [
+          {
+            "kind": "sst_front",
+            "label": "Temperature front",
+            "lat": 17.75,
+            "lon": -76.75,
+            "strength": 0.2974,
+            "unit": "\u00b0C/100 km",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 17.58334,
+            "lon": -76.33333,
+            "strength": 7.5969,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 0,
+            "persistence": "not established"
+          },
+          {
+            "kind": "eddy_candidate",
+            "label": "Possible eddy / rotation",
+            "lat": 17.66667,
+            "lon": -76.91666,
+            "strength": 9.1146,
             "unit": "10\u207b\u2076 s\u207b\u00b9",
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
@@ -18120,6 +17448,60 @@
             "search_radius_km": 12.8,
             "interpretation": "Environmental feature, not a verified fishing hotspot",
             "historical_matching_dates": 4,
+            "persistence": "repeated feature"
+          }
+        ],
+        "model_version": "3.9.2"
+      },
+      {
+        "date": "2026-12-06",
+        "features": [
+          {
+            "kind": "sst_front",
+            "label": "Temperature front",
+            "lat": 17.66667,
+            "lon": -77.33333,
+            "strength": 1.0061,
+            "unit": "\u00b0C/100 km",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "convergence",
+            "label": "Current convergence",
+            "lat": 17.66667,
+            "lon": -77.41666,
+            "strength": 3.434,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 4,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "shear",
+            "label": "Current shear",
+            "lat": 17.58334,
+            "lon": -77.41666,
+            "strength": 14.1358,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 5,
+            "persistence": "repeated feature"
+          },
+          {
+            "kind": "eddy_candidate",
+            "label": "Possible eddy / rotation",
+            "lat": 17.58334,
+            "lon": -77.41666,
+            "strength": 15.7406,
+            "unit": "10\u207b\u2076 s\u207b\u00b9",
+            "search_radius_km": 12.8,
+            "interpretation": "Environmental feature, not a verified fishing hotspot",
+            "historical_matching_dates": 3,
             "persistence": "repeated feature"
           }
         ],
