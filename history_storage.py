@@ -77,12 +77,23 @@ def validate_history(raw):
     return data
 
 
+def with_content(item):
+    """GitHub's contents API leaves 'content' empty for files over 1 MB (encoding 'none').
+    Fetch those through the git blob API instead, which returns files up to 100 MB."""
+    if item and not item.get('content') and item.get('sha'):
+        blob = request('GET', f"/git/blobs/{item['sha']}")
+        if not blob or not blob.get('content'):
+            raise RuntimeError(f"Could not read {item.get('path', 'history file')} ({item.get('size')} bytes)")
+        item = dict(item, content=blob['content'], encoding=blob.get('encoding', 'base64'))
+    return item
+
+
 def get_content():
-    return request('GET', f'/contents/{FILE}?ref={BRANCH}')
+    return with_content(request('GET', f'/contents/{FILE}?ref={BRANCH}'))
 
 
 def feature_content():
-    return request('GET', f'/contents/{FEATURE_FILE}?ref={BRANCH}')
+    return with_content(request('GET', f'/contents/{FEATURE_FILE}?ref={BRANCH}'))
 
 
 def restore_features():
