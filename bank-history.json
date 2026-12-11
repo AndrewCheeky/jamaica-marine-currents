@@ -2707,7 +2707,8 @@
           "grouper:bottom": 79,
           "mackerel:trolling": 82,
           "mackerel:jigging": 84
-        }
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "california": [
@@ -5401,21 +5402,22 @@
         "current_knots": 0.21,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 84,
-          "tuna:trolling": 86,
-          "tuna:jigging": 84,
-          "wahoo:trolling": 76,
-          "wahoo:jigging": 82,
-          "marlin:trolling": 82,
-          "snapper:bottom": 94,
-          "snapper:jigging": 91,
-          "jacks:jigging": 82,
-          "jacks:bottom": 80,
-          "grouper:jigging": 91,
-          "grouper:bottom": 94,
-          "mackerel:trolling": 89,
-          "mackerel:jigging": 86
-        }
+          "mahi:trolling": 82,
+          "tuna:trolling": 85,
+          "tuna:jigging": 81,
+          "wahoo:trolling": 74,
+          "wahoo:jigging": 80,
+          "marlin:trolling": 80,
+          "snapper:bottom": 92,
+          "snapper:jigging": 88,
+          "jacks:jigging": 80,
+          "jacks:bottom": 78,
+          "grouper:jigging": 88,
+          "grouper:bottom": 92,
+          "mackerel:trolling": 87,
+          "mackerel:jigging": 84
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "southdrop": [
@@ -8123,7 +8125,8 @@
           "grouper:bottom": 34,
           "mackerel:trolling": 67,
           "mackerel:jigging": 66
-        }
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "portroyal": [
@@ -10817,21 +10820,22 @@
         "current_knots": 0.19,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 76,
-          "tuna:trolling": 79,
-          "tuna:jigging": 64,
-          "wahoo:trolling": 66,
-          "wahoo:jigging": 60,
-          "marlin:trolling": 75,
-          "snapper:bottom": 31,
-          "snapper:jigging": 37,
-          "jacks:jigging": 51,
-          "jacks:bottom": 37,
-          "grouper:jigging": 37,
-          "grouper:bottom": 31,
-          "mackerel:trolling": 75,
-          "mackerel:jigging": 67
-        }
+          "mahi:trolling": 75,
+          "tuna:trolling": 78,
+          "tuna:jigging": 62,
+          "wahoo:trolling": 64,
+          "wahoo:jigging": 58,
+          "marlin:trolling": 73,
+          "snapper:bottom": 29,
+          "snapper:jigging": 35,
+          "jacks:jigging": 48,
+          "jacks:bottom": 35,
+          "grouper:jigging": 35,
+          "grouper:bottom": 29,
+          "mackerel:trolling": 73,
+          "mackerel:jigging": 64
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "henryholmes": [
@@ -13539,7 +13543,8 @@
           "grouper:bottom": 56,
           "mackerel:trolling": 91,
           "mackerel:jigging": 90
-        }
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "grappler": [
@@ -16247,7 +16252,8 @@
           "grouper:bottom": 44,
           "mackerel:trolling": 81,
           "mackerel:jigging": 82
-        }
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "formigas": [
@@ -18955,7 +18961,8 @@
           "grouper:bottom": 40,
           "mackerel:trolling": 85,
           "mackerel:jigging": 81
-        }
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "mobayair": [
@@ -21663,7 +21670,8 @@
           "grouper:bottom": 71,
           "mackerel:trolling": 83,
           "mackerel:jigging": 85
-        }
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "castle": [
@@ -24357,21 +24365,22 @@
         "current_knots": 0.14,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 72,
-          "tuna:trolling": 74,
-          "tuna:jigging": 78,
-          "wahoo:trolling": 65,
-          "wahoo:jigging": 76,
-          "marlin:trolling": 66,
-          "snapper:bottom": 88,
-          "snapper:jigging": 83,
-          "jacks:jigging": 79,
-          "jacks:bottom": 83,
-          "grouper:jigging": 83,
-          "grouper:bottom": 88,
-          "mackerel:trolling": 74,
-          "mackerel:jigging": 72
-        }
+          "mahi:trolling": 69,
+          "tuna:trolling": 71,
+          "tuna:jigging": 73,
+          "wahoo:trolling": 61,
+          "wahoo:jigging": 70,
+          "marlin:trolling": 62,
+          "snapper:bottom": 85,
+          "snapper:jigging": 78,
+          "jacks:jigging": 74,
+          "jacks:bottom": 78,
+          "grouper:jigging": 78,
+          "grouper:bottom": 85,
+          "mackerel:trolling": 70,
+          "mackerel:jigging": 66
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "riverm": [
@@ -27065,21 +27074,22 @@
         "current_knots": 0.13,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 75,
-          "tuna:trolling": 75,
-          "tuna:jigging": 77,
-          "wahoo:trolling": 71,
-          "wahoo:jigging": 74,
-          "marlin:trolling": 69,
-          "snapper:bottom": 87,
-          "snapper:jigging": 82,
-          "jacks:jigging": 78,
-          "jacks:bottom": 82,
-          "grouper:jigging": 82,
-          "grouper:bottom": 87,
-          "mackerel:trolling": 73,
-          "mackerel:jigging": 71
-        }
+          "mahi:trolling": 73,
+          "tuna:trolling": 73,
+          "tuna:jigging": 74,
+          "wahoo:trolling": 68,
+          "wahoo:jigging": 71,
+          "marlin:trolling": 66,
+          "snapper:bottom": 86,
+          "snapper:jigging": 78,
+          "jacks:jigging": 74,
+          "jacks:bottom": 78,
+          "grouper:jigging": 78,
+          "grouper:bottom": 86,
+          "mackerel:trolling": 71,
+          "mackerel:jigging": 67
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "falmouth": [
@@ -29787,7 +29797,8 @@
           "grouper:bottom": 96,
           "mackerel:trolling": 85,
           "mackerel:jigging": 88
-        }
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "morant": [
@@ -32481,21 +32492,22 @@
         "current_knots": 0.22,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 71,
-          "tuna:trolling": 75,
-          "tuna:jigging": 64,
-          "wahoo:trolling": 60,
-          "wahoo:jigging": 57,
-          "marlin:trolling": 66,
-          "snapper:bottom": 32,
-          "snapper:jigging": 39,
-          "jacks:jigging": 50,
-          "jacks:bottom": 39,
-          "grouper:jigging": 39,
-          "grouper:bottom": 32,
-          "mackerel:trolling": 69,
-          "mackerel:jigging": 65
-        }
+          "mahi:trolling": 70,
+          "tuna:trolling": 74,
+          "tuna:jigging": 63,
+          "wahoo:trolling": 59,
+          "wahoo:jigging": 56,
+          "marlin:trolling": 65,
+          "snapper:bottom": 31,
+          "snapper:jigging": 38,
+          "jacks:jigging": 49,
+          "jacks:bottom": 38,
+          "grouper:jigging": 38,
+          "grouper:bottom": 31,
+          "mackerel:trolling": 68,
+          "mackerel:jigging": 63
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "maiden": [
@@ -35189,21 +35201,22 @@
         "current_knots": 0.19,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 79,
-          "tuna:trolling": 83,
-          "tuna:jigging": 67,
-          "wahoo:trolling": 68,
-          "wahoo:jigging": 62,
-          "marlin:trolling": 77,
-          "snapper:bottom": 39,
-          "snapper:jigging": 44,
-          "jacks:jigging": 55,
-          "jacks:bottom": 43,
-          "grouper:jigging": 45,
-          "grouper:bottom": 40,
-          "mackerel:trolling": 79,
-          "mackerel:jigging": 71
-        }
+          "mahi:trolling": 78,
+          "tuna:trolling": 82,
+          "tuna:jigging": 64,
+          "wahoo:trolling": 66,
+          "wahoo:jigging": 60,
+          "marlin:trolling": 75,
+          "snapper:bottom": 37,
+          "snapper:jigging": 42,
+          "jacks:jigging": 53,
+          "jacks:bottom": 40,
+          "grouper:jigging": 43,
+          "grouper:bottom": 39,
+          "mackerel:trolling": 77,
+          "mackerel:jigging": 68
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "cowbay": [
@@ -36199,21 +36212,22 @@
         "current_knots": 0.26,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 93,
-          "tuna:trolling": 92,
-          "tuna:jigging": 93,
-          "wahoo:trolling": 93,
-          "wahoo:jigging": 93,
-          "marlin:trolling": 91,
-          "snapper:bottom": 77,
-          "snapper:jigging": 79,
-          "jacks:jigging": 93,
-          "jacks:bottom": 95,
-          "grouper:jigging": 77,
-          "grouper:bottom": 75,
-          "mackerel:trolling": 91,
-          "mackerel:jigging": 90
-        }
+          "mahi:trolling": 90,
+          "tuna:trolling": 90,
+          "tuna:jigging": 89,
+          "wahoo:trolling": 90,
+          "wahoo:jigging": 89,
+          "marlin:trolling": 88,
+          "snapper:bottom": 74,
+          "snapper:jigging": 74,
+          "jacks:jigging": 89,
+          "jacks:bottom": 90,
+          "grouper:jigging": 73,
+          "grouper:bottom": 72,
+          "mackerel:trolling": 87,
+          "mackerel:jigging": 84
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ],
     "pigeion": [
@@ -37209,21 +37223,22 @@
         "current_knots": 0.27,
         "score_model_version": "JMM-OPP-2.0.0",
         "species_scores": {
-          "mahi:trolling": 80,
-          "tuna:trolling": 83,
-          "tuna:jigging": 70,
-          "wahoo:trolling": 71,
-          "wahoo:jigging": 67,
-          "marlin:trolling": 80,
-          "snapper:bottom": 41,
-          "snapper:jigging": 49,
-          "jacks:jigging": 60,
-          "jacks:bottom": 47,
-          "grouper:jigging": 50,
-          "grouper:bottom": 42,
-          "mackerel:trolling": 82,
-          "mackerel:jigging": 77
-        }
+          "mahi:trolling": 78,
+          "tuna:trolling": 81,
+          "tuna:jigging": 67,
+          "wahoo:trolling": 69,
+          "wahoo:jigging": 63,
+          "marlin:trolling": 77,
+          "snapper:bottom": 39,
+          "snapper:jigging": 46,
+          "jacks:jigging": 56,
+          "jacks:bottom": 44,
+          "grouper:jigging": 47,
+          "grouper:bottom": 40,
+          "mackerel:trolling": 79,
+          "mackerel:jigging": 73
+        },
+        "last_checked_at_utc": "2026-12-11T06:49:06+00:00"
       }
     ]
   }
