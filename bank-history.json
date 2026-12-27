@@ -3557,6 +3557,32 @@
           "mackerel:jigging": 76
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.54,
+        "chlorophyll_mg_m3": 0.14,
+        "current_knots": 0.42,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 76,
+          "tuna:trolling": 80,
+          "tuna:jigging": 78,
+          "wahoo:trolling": 68,
+          "wahoo:jigging": 72,
+          "marlin:trolling": 73,
+          "snapper:bottom": 71,
+          "snapper:jigging": 75,
+          "jacks:jigging": 71,
+          "jacks:bottom": 66,
+          "grouper:jigging": 82,
+          "grouper:bottom": 79,
+          "mackerel:trolling": 82,
+          "mackerel:jigging": 84
+        }
       }
     ],
     "california": [
@@ -7114,6 +7140,32 @@
           "mackerel:jigging": 77
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.63,
+        "chlorophyll_mg_m3": 0.15,
+        "current_knots": 0.26,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 76,
+          "tuna:trolling": 79,
+          "tuna:jigging": 83,
+          "wahoo:trolling": 70,
+          "wahoo:jigging": 79,
+          "marlin:trolling": 72,
+          "snapper:bottom": 94,
+          "snapper:jigging": 93,
+          "jacks:jigging": 81,
+          "jacks:bottom": 82,
+          "grouper:jigging": 93,
+          "grouper:bottom": 94,
+          "mackerel:trolling": 82,
+          "mackerel:jigging": 84
+        }
       }
     ],
     "southdrop": [
@@ -10671,6 +10723,32 @@
           "mackerel:jigging": 66
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.52,
+        "chlorophyll_mg_m3": 0.11,
+        "current_knots": 0.64,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 77,
+          "tuna:trolling": 74,
+          "tuna:jigging": 73,
+          "wahoo:trolling": 79,
+          "wahoo:jigging": 70,
+          "marlin:trolling": 73,
+          "snapper:bottom": 34,
+          "snapper:jigging": 44,
+          "jacks:jigging": 61,
+          "jacks:bottom": 56,
+          "grouper:jigging": 44,
+          "grouper:bottom": 34,
+          "mackerel:trolling": 67,
+          "mackerel:jigging": 66
+        }
       }
     ],
     "portroyal": [
@@ -14228,6 +14306,32 @@
           "mackerel:jigging": 56
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.64,
+        "chlorophyll_mg_m3": 0.9,
+        "current_knots": 0.19,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 67,
+          "tuna:trolling": 71,
+          "tuna:jigging": 60,
+          "wahoo:trolling": 57,
+          "wahoo:jigging": 53,
+          "marlin:trolling": 63,
+          "snapper:bottom": 29,
+          "snapper:jigging": 36,
+          "jacks:jigging": 47,
+          "jacks:bottom": 36,
+          "grouper:jigging": 36,
+          "grouper:bottom": 29,
+          "mackerel:trolling": 66,
+          "mackerel:jigging": 61
+        }
       }
     ],
     "henryholmes": [
@@ -17785,6 +17889,32 @@
           "mackerel:jigging": 85
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.7,
+        "chlorophyll_mg_m3": 0.14,
+        "current_knots": 0.6,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 87,
+          "tuna:trolling": 84,
+          "tuna:jigging": 88,
+          "wahoo:trolling": 90,
+          "wahoo:jigging": 90,
+          "marlin:trolling": 86,
+          "snapper:bottom": 55,
+          "snapper:jigging": 62,
+          "jacks:jigging": 86,
+          "jacks:bottom": 87,
+          "grouper:jigging": 60,
+          "grouper:bottom": 53,
+          "mackerel:trolling": 84,
+          "mackerel:jigging": 83
+        }
       }
     ],
     "grappler": [
@@ -21342,6 +21472,32 @@
           "mackerel:jigging": 82
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.71,
+        "chlorophyll_mg_m3": 0.14,
+        "current_knots": 0.69,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 95,
+          "tuna:trolling": 94,
+          "tuna:jigging": 94,
+          "wahoo:trolling": 96,
+          "wahoo:jigging": 93,
+          "marlin:trolling": 94,
+          "snapper:bottom": 48,
+          "snapper:jigging": 56,
+          "jacks:jigging": 88,
+          "jacks:bottom": 86,
+          "grouper:jigging": 56,
+          "grouper:bottom": 47,
+          "mackerel:trolling": 91,
+          "mackerel:jigging": 89
+        }
       }
     ],
     "formigas": [
@@ -24899,6 +25055,32 @@
           "mackerel:jigging": 81
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.83,
+        "chlorophyll_mg_m3": 0.14,
+        "current_knots": 0.56,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 75,
+          "tuna:trolling": 79,
+          "tuna:jigging": 71,
+          "wahoo:trolling": 66,
+          "wahoo:jigging": 64,
+          "marlin:trolling": 72,
+          "snapper:bottom": 37,
+          "snapper:jigging": 47,
+          "jacks:jigging": 57,
+          "jacks:bottom": 46,
+          "grouper:jigging": 47,
+          "grouper:bottom": 37,
+          "mackerel:trolling": 75,
+          "mackerel:jigging": 73
+        }
       }
     ],
     "mobayair": [
@@ -28456,6 +28638,32 @@
           "mackerel:jigging": 85
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.73,
+        "chlorophyll_mg_m3": 0.13,
+        "current_knots": 0.34,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 85,
+          "tuna:trolling": 84,
+          "tuna:jigging": 91,
+          "wahoo:trolling": 86,
+          "wahoo:jigging": 89,
+          "marlin:trolling": 82,
+          "snapper:bottom": 73,
+          "snapper:jigging": 76,
+          "jacks:jigging": 91,
+          "jacks:bottom": 94,
+          "grouper:jigging": 75,
+          "grouper:bottom": 71,
+          "mackerel:trolling": 83,
+          "mackerel:jigging": 85
+        }
       }
     ],
     "castle": [
@@ -32013,6 +32221,32 @@
           "mackerel:jigging": 78
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.87,
+        "chlorophyll_mg_m3": 0.14,
+        "current_knots": 0.19,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 84,
+          "tuna:trolling": 86,
+          "tuna:jigging": 87,
+          "wahoo:trolling": 78,
+          "wahoo:jigging": 87,
+          "marlin:trolling": 82,
+          "snapper:bottom": 93,
+          "snapper:jigging": 89,
+          "jacks:jigging": 88,
+          "jacks:bottom": 89,
+          "grouper:jigging": 89,
+          "grouper:bottom": 93,
+          "mackerel:trolling": 87,
+          "mackerel:jigging": 84
+        }
       }
     ],
     "riverm": [
@@ -35570,6 +35804,32 @@
           "mackerel:jigging": 67
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.83,
+        "chlorophyll_mg_m3": 0.14,
+        "current_knots": 0.14,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 75,
+          "tuna:trolling": 75,
+          "tuna:jigging": 78,
+          "wahoo:trolling": 72,
+          "wahoo:jigging": 76,
+          "marlin:trolling": 69,
+          "snapper:bottom": 88,
+          "snapper:jigging": 83,
+          "jacks:jigging": 79,
+          "jacks:bottom": 83,
+          "grouper:jigging": 83,
+          "grouper:bottom": 88,
+          "mackerel:trolling": 74,
+          "mackerel:jigging": 72
+        }
       }
     ],
     "falmouth": [
@@ -39127,6 +39387,32 @@
           "mackerel:jigging": 88
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.78,
+        "chlorophyll_mg_m3": 0.13,
+        "current_knots": 0.27,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 76,
+          "tuna:trolling": 72,
+          "tuna:jigging": 81,
+          "wahoo:trolling": 78,
+          "wahoo:jigging": 81,
+          "marlin:trolling": 72,
+          "snapper:bottom": 92,
+          "snapper:jigging": 91,
+          "jacks:jigging": 84,
+          "jacks:bottom": 91,
+          "grouper:jigging": 91,
+          "grouper:bottom": 92,
+          "mackerel:trolling": 75,
+          "mackerel:jigging": 78
+        }
       }
     ],
     "morant": [
@@ -42684,6 +42970,32 @@
           "mackerel:jigging": 80
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.75,
+        "chlorophyll_mg_m3": 0.13,
+        "current_knots": 0.7,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 75,
+          "tuna:trolling": 79,
+          "tuna:jigging": 71,
+          "wahoo:trolling": 66,
+          "wahoo:jigging": 64,
+          "marlin:trolling": 72,
+          "snapper:bottom": 36,
+          "snapper:jigging": 46,
+          "jacks:jigging": 57,
+          "jacks:bottom": 46,
+          "grouper:jigging": 46,
+          "grouper:bottom": 36,
+          "mackerel:trolling": 75,
+          "mackerel:jigging": 73
+        }
       }
     ],
     "maiden": [
@@ -46241,6 +46553,32 @@
           "mackerel:jigging": 59
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.64,
+        "chlorophyll_mg_m3": 0.24,
+        "current_knots": 0.19,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 69,
+          "tuna:trolling": 73,
+          "tuna:jigging": 62,
+          "wahoo:trolling": 58,
+          "wahoo:jigging": 54,
+          "marlin:trolling": 64,
+          "snapper:bottom": 36,
+          "snapper:jigging": 42,
+          "jacks:jigging": 50,
+          "jacks:bottom": 40,
+          "grouper:jigging": 43,
+          "grouper:bottom": 38,
+          "mackerel:trolling": 69,
+          "mackerel:jigging": 64
+        }
       }
     ],
     "cowbay": [
@@ -48100,6 +48438,32 @@
           "mackerel:jigging": 73
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.63,
+        "chlorophyll_mg_m3": 0.16,
+        "current_knots": 0.19,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 79,
+          "tuna:trolling": 78,
+          "tuna:jigging": 82,
+          "wahoo:trolling": 78,
+          "wahoo:jigging": 80,
+          "marlin:trolling": 74,
+          "snapper:bottom": 71,
+          "snapper:jigging": 70,
+          "jacks:jigging": 82,
+          "jacks:bottom": 86,
+          "grouper:jigging": 69,
+          "grouper:bottom": 69,
+          "mackerel:trolling": 76,
+          "mackerel:jigging": 75
+        }
       }
     ],
     "pigeion": [
@@ -49959,6 +50323,32 @@
           "mackerel:jigging": 56
         },
         "last_checked_at_utc": "2026-12-27T06:49:01+00:00"
+      },
+      {
+        "collected_at_utc": "2026-12-27T16:04:14+00:00",
+        "sst_date": "2026-12-28",
+        "current_date": "2026-12-27",
+        "chlorophyll_date": "2026-12-26",
+        "sst_c": 28.54,
+        "chlorophyll_mg_m3": 0.71,
+        "current_knots": 0.09,
+        "score_model_version": "JMM-OPP-2.0.0",
+        "species_scores": {
+          "mahi:trolling": 64,
+          "tuna:trolling": 68,
+          "tuna:jigging": 53,
+          "wahoo:trolling": 51,
+          "wahoo:jigging": 46,
+          "marlin:trolling": 57,
+          "snapper:bottom": 31,
+          "snapper:jigging": 33,
+          "jacks:jigging": 41,
+          "jacks:bottom": 32,
+          "grouper:jigging": 34,
+          "grouper:bottom": 32,
+          "mackerel:trolling": 61,
+          "mackerel:jigging": 53
+        }
       }
     ]
   }
